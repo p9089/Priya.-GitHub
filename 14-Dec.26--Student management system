@@ -1,0 +1,58 @@
+student=[]
+
+while True:
+    print("\n===== STUDENT MANAGEMENT SYSTEM=====")
+
+ print("1.Add student")
+ print("2.view student")
+ print("3.check result")
+ print("4.exit")
+
+ choice= input("enter you choice:")
+
+ if choice =="1":
+    name = input("enter student name:")
+    marks = float(input("enter student marks:"))
+
+    student = {
+          "name": name,
+          "marks": marks
+    
+    }
+
+    student.append(student)
+    print("student added successfully!")
+
+ elif choice =="2":
+    for student in student:
+        print("Name:",student["name"])
+        print("marks:",student["marks"])
+
+ elif  choice == "3":
+      name = input("enter student name:") 
+
+
+      found = False
+
+ for student in student:
+     if student["name].lower()== name.lower():"]
+      print("marks",student["marks"])
+
+ if student["marks"] >== 40:
+   print("Result:Pass")
+ else:
+   print("Result:Fails")
+
+ found = True
+
+if not found:
+   print("student not found!")
+
+elif choice =="4":
+    print("Thank you!")   
+    break
+
+else:
+  print("invalid choice!")
+   
+                  
