@@ -1,0 +1,113 @@
+print(---------)
+print(library management system)
+print(---------)
+
+book[]
+
+  def add book():
+    book_name= input("enter  book name to return:")
+    author= input("enter author name")
+    price= float(input("enter book price:"))
+
+ Book ={
+       "name": book_name,
+       "author": author,
+       "price": price,
+       "status": "Available"
+ }
+
+ books.append(book)
+ print("book added successfully!")
+
+def display_book():
+    print("\n-----ALL BOOKS -----")
+
+    if len(books)==0:
+        print("NO Book availabe")
+
+    else:
+        for book in book:
+            print("book name:",book["name"])    
+            print("author:",book ["author"])
+            print("price:", book["price"])
+            print("status:", book["status"])
+            print("--------------------")
+
+def search_book():
+     name = input("enter book name:")
+
+    for book in book:
+     if book["name"].lower()==name.lower():
+         print("book found!")
+         print("author:",book["author"])
+         print("price:",book["price"])
+         print("status:",book["status"])
+         return
+
+       print("Book not found!")
+
+def issue_book():
+    name = input("enter book name to issue:")     
+
+    for book in book:
+        if book["name"].lower() == name.lower
+
+        if book["status"] == availabe":
+            book["status"] = "issued"
+            print("Book issued successfully!")
+        else:
+            print("Book alrady issued!")
+
+            return
+
+     print("book not found!")
+
+def return_book():
+    name = input("enter book name to return:")    
+
+    for book in book:
+         if book["name"]. lower() == name.lower():
+
+             if book["Status"] == "issued":
+                 book["status"]= "Available"
+                 print("book returned successfully!")
+             else:
+                 print("This book is not issued!")    
+
+                 return
+
+             print("Book not found!")
+
+             while True:
+
+                 print("\n1.Add book")
+                 print("2.display book")
+                 print("3.search book")
+                 print("4.issue  book")
+                 print("5.return book")
+                 print("6.exit")
+
+  choice = input("enter your choice:")
+
+ if choice =="1":
+    add_book()
+
+elif choice=="2":
+   display_book()
+
+elif choice=="3":
+    search_book()
+
+elif choice"4":
+     issue_book()
+
+elif choice=="5":
+     return_book()
+
+elif choice == "6":
+    print("Thank youfor using library system!")
+    break
+else:
+    print("invaild choice! Try again")
+  
+             
